@@ -11,6 +11,7 @@
   {"gramm": "POSTP.*,pl.*"},
   {"wf": "manər", "gramm": "^PRON$"},
   {"wf": "^mis(it|an(e|um|ən))$", "gramm": "N.*,PN"},
+  {"wf": ".*tn$", "gramm": ".*ptcp_npst.*"},
   {"wf": "kastəl", "lemma": "kas"},
   {"wf": "pasan", "lemma": "pasa"},
   {"wf": "pasan", "lemma": "pas"},

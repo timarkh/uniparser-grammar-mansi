@@ -299,8 +299,6 @@
   paradigm: NMLZ-poss-e
 
 -paradigm: NMLZ_te
- -flex: .
-  gramm: sg,nom
  -flex: .t//.ta
   gramm: sg,loc
   gloss: LOC
@@ -1025,246 +1023,330 @@
  -flex: .m<.>//.um<.>
   gramm: 1sg
   gloss: POSS.1SG
+  paradigm: N-case-numposs
  -flex: .mēn<.>//.amen<.>//.umēn<.>
   gramm: 1du
   gloss: POSS.1DU
+  paradigm: N-case-numposs
  -flex: .w<.>
   gramm: 1pl
   gloss: POSS.1PL
   regex-prev: .*[aeiouāēīōūə][.<>]*$
+  paradigm: N-case-numposs
  -flex: .uw<.>
   gramm: 1pl
   gloss: POSS.1PL
   regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
+  paradigm: N-case-numposs
  -flex: .n<.>
   gramm: 2sg
   gloss: POSS.2SG
   regex-prev: .*[aeiouāēīōūə][.<>]*$
+  paradigm: N-case-numposs
  -flex: .ən<.>
   gramm: 2sg
   gloss: POSS.2SG
   regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
+  paradigm: N-case-numposs
  -flex: .en<.>//.ēn<.>
   gramm: 2du_pl
   gloss: POSS.2DU/PL
- -flex: .te<.>
-  gramm: 3sg
+  paradigm: N-case-numposs
+ -flex: .te
+  gramm: 3sg,nom
   gloss: POSS.3SG
   regex-prev: .*[aeiouāēīōūə][.<>]*$
+ -flex: .te<.>
+  gramm: 3sg,nonst
+  gloss: POSS.3SG
+  regex-prev: .*[aeiouāēīōūə][.<>]*$
+  regex-next: ^[.<>0-9,]*[a-zāēīōūəɕɣŋ].*
+  paradigm: N-case-numposs
  -flex: .tē<.>
   gramm: 3sg
   gloss: POSS.3SG
   regex-prev: .*[aeiouāēīōūə][.<>]*$
   regex-next: ^[.<>0-9,]*[a-zāēīōūəɕɣŋ].*
- -flex: .e<.>
-  gramm: 3sg
+  paradigm: N-case-numposs
+ -flex: .e
+  gramm: 3sg,nom
   gloss: POSS.3SG
   regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
+ -flex: .e<.>
+  gramm: 3sg,nonst
+  gloss: POSS.3SG
+  regex-next: ^[.<>0-9,]*[a-zāēīōūəɕɣŋ].*
+  regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
+  paradigm: N-case-numposs
  -flex: .ē<.>
   gramm: 3sg
   gloss: POSS.3SG
   regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
   regex-next: ^[.<>0-9,]*[a-zāēīōūəɕɣŋ].*
+  paradigm: N-case-numposs
  -flex: .tēn<.>
   gramm: 3du
   gloss: POSS.3DU
   regex-prev: .*[aeiouāēīōūə][.<>]*$
+  paradigm: N-case-numposs
  -flex: .en<.>//.ēn<.>
   gramm: 3du
   gloss: POSS.3DU
   regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
+  paradigm: N-case-numposs
  -flex: .nəl<.>//.janəl<.>
   gramm: 3pl
   gloss: POSS.3PL
   regex-prev: .*[aeiouāēīōūə][.<>]*$
+  paradigm: N-case-numposs
  -flex: .anəl<.>
   gramm: 3pl
   gloss: POSS.3PL
   regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
- paradigm: N-case-numposs
+  paradigm: N-case-numposs
 
 
 -paradigm: N-poss-syncop
  -flex: <0>.m<.>//.um<.>
   gramm: 1sg
   gloss: POSS.1SG
+  paradigm: N-case-numposs
  -flex: <0>.mēn<.>//.amen<.>//.umēn<.>
   gramm: 1du
   gloss: POSS.1DU
+  paradigm: N-case-numposs
  -flex: <0>.w<.>//.uw<.>
   gramm: 1pl
   gloss: POSS.1PL
+  paradigm: N-case-numposs
  -flex: .ən<.>
   gramm: 2sg
   gloss: POSS.2SG
+  paradigm: N-case-numposs
  -flex: .en<.>//.ēn<.>
   gramm: 2du_pl
   gloss: POSS.2DU/PL
- -flex: .e<.>
-  gramm: 3sg
+  paradigm: N-case-numposs
+ -flex: .e
+  gramm: 3sg,nom
   gloss: POSS.3SG
+ -flex: .e<.>
+  gramm: 3sg,nonst
+  gloss: POSS.3SG
+  regex-next: ^[.<>0-9,]*[a-zāēīōūəɕɣŋ].*
+  paradigm: N-case-numposs
  -flex: .ē<.>
   gramm: 3sg
   gloss: POSS.3SG
   regex-next: ^[.<>0-9,]*[a-zāēīōūəɕɣŋ].*
+  paradigm: N-case-numposs
  -flex: .en<.>//.ēn<.>
   gramm: 3du
   gloss: POSS.3DU
+  paradigm: N-case-numposs
  -flex: <0>.tēn<.>
   gramm: 3du
   gloss: POSS.3DU
+  paradigm: N-case-numposs
  -flex: <0>.nəl<.>//<0>.janəl<.>
   gramm: 3pl
   gloss: POSS.3PL
   regex-prev: .*[aeiouāēīōūə][.<>]*$
+  paradigm: N-case-numposs
  -flex: .anəl<.>
   gramm: 3pl
   gloss: POSS.3PL
   regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
- paradigm: N-case-numposs
+  paradigm: N-case-numposs
 
 
 -paradigm: N-poss-n
  -flex: .m<.>//<0>.um<.>
   gramm: 1sg
   gloss: POSS.1SG
+  paradigm: N-case-numposs
  -flex: .mēn<.>//<0>.amen<.>//<0>.umēn<.>
   gramm: 1du
   gloss: POSS.1DU
+  paradigm: N-case-numposs
  -flex: .w<.>//<0>.uw<.>
   gramm: 1pl
   gloss: POSS.1PL
+  paradigm: N-case-numposs
  -flex: <0>.ən<.>
   gramm: 2sg
   gloss: POSS.2SG
+  paradigm: N-case-numposs
  -flex: <0>.en<.>//<0>.ēn<.>
   gramm: 2du_pl
   gloss: POSS.2DU/PL
- -flex: <0>.e<.>
-  gramm: 3sg
+  paradigm: N-case-numposs
+ -flex: <0>.e
+  gramm: 3sg,nom
   gloss: POSS.3SG
+ -flex: <0>.e<.>
+  gramm: 3sg,nonst
+  gloss: POSS.3SG
+  regex-next: ^[.<>0-9,]*[a-zāēīōūəɕɣŋ].*
+  paradigm: N-case-numposs
  -flex: <0>.ē<.>
   gramm: 3sg
   gloss: POSS.3SG
   regex-next: ^[.<>0-9,]*[a-zāēīōūəɕɣŋ].*
+  paradigm: N-case-numposs
  -flex: <0>.en<.>//<0>.ēn<.>
   gramm: 3du
   gloss: POSS.3DU
+  paradigm: N-case-numposs
  -flex: .tēn<.>
   gramm: 3du
   gloss: POSS.3DU
+  paradigm: N-case-numposs
  -flex: .nəl<.>//.janəl<.>
   gramm: 3pl
   gloss: POSS.3PL
   regex-prev: .*[aeiouāēīōūə][.<>]*$
+  paradigm: N-case-numposs
  -flex: <0>.anəl<.>
   gramm: 3pl
   gloss: POSS.3PL
   regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
- paradigm: N-case-numposs
+  paradigm: N-case-numposs
 
 
 -paradigm: NMLZ-poss-e
  -flex: .m<.>//.um<.>
   gramm: 1sg
   gloss: POSS.1SG
+  paradigm: NMLZ-case-poss
  -flex: .mēn<.>//.amen<.>//.umēn<.>
   gramm: 1du
   gloss: POSS.1DU
+  paradigm: NMLZ-case-poss
  -flex: .w<.>
   gramm: 1pl
   gloss: POSS.1PL
   regex-prev: .*[aeiouāēīōūə][.<>]*$
+  paradigm: NMLZ-case-poss
  -flex: .uw<.>
   gramm: 1pl
   gloss: POSS.1PL
   regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
+  paradigm: NMLZ-case-poss
  -flex: .n<.>
   gramm: 2sg
   gloss: POSS.2SG
   regex-prev: .*[aeiouāēīōūə][.<>]*$
+  paradigm: NMLZ-case-poss
  -flex: .ən<.>
   gramm: 2sg
   gloss: POSS.2SG
   regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
+  paradigm: NMLZ-case-poss
  -flex: .en<.>//.ēn<.>
   gramm: 2du_pl
   gloss: POSS.2DU/PL
- -flex: .e<.>
-  gramm: 3sg
+  paradigm: NMLZ-case-poss
+ -flex: .e
+  gramm: 3sg,nom
   gloss: POSS.3SG
+ -flex: .e<.>
+  gramm: 3sg,nonst
+  gloss: POSS.3SG
+  regex-next: ^[.<>0-9,]*[a-zāēīōūəɕɣŋ].*
+  paradigm: NMLZ-case-poss
  -flex: .ē<.>
   gramm: 3sg
   gloss: POSS.3SG
   regex-next: ^[.<>0-9,]*[a-zāēīōūəɕɣŋ].*
+  paradigm: NMLZ-case-poss
  -flex: .tēn<.>
   gramm: 3du
   gloss: POSS.3DU
   regex-prev: .*[aeiouāēīōūə][.<>]*$
+  paradigm: NMLZ-case-poss
  -flex: .en<.>//.ēn<.>
   gramm: 3du
   gloss: POSS.3DU
   regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
+  paradigm: NMLZ-case-poss
  -flex: .nəl//.janəl
   gramm: 3pl
   gloss: POSS.3PL
   regex-prev: .*[aeiouāēīōūə][.<>]*$
+  paradigm: NMLZ-case-poss
  -flex: .anəl
   gramm: 3pl
   gloss: POSS.3PL
   regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
- paradigm: NMLZ-case-poss
+  paradigm: NMLZ-case-poss
 
 -paradigm: NMLZ-poss-te
  -flex: .m<.>//.um<.>
   gramm: 1sg
   gloss: POSS.1SG
+  paradigm: NMLZ-case-poss
  -flex: .mēn<.>//.amen<.>//.umēn<.>
   gramm: 1du
   gloss: POSS.1DU
+  paradigm: NMLZ-case-poss
  -flex: .w<.>
   gramm: 1pl
   gloss: POSS.1PL
   regex-prev: .*[aeiouāēīōūə][.<>]*$
+  paradigm: NMLZ-case-poss
  -flex: .uw<.>
   gramm: 1pl
   gloss: POSS.1PL
   regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
+  paradigm: NMLZ-case-poss
  -flex: .n<.>
   gramm: 2sg
   gloss: POSS.2SG
   regex-prev: .*[aeiouāēīōūə][.<>]*$
+  paradigm: NMLZ-case-poss
  -flex: .ən<.>
   gramm: 2sg
   gloss: POSS.2SG
   regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
+  paradigm: NMLZ-case-poss
  -flex: .en<.>//.ēn<.>
   gramm: 2du_pl
   gloss: POSS.2DU/PL
- -flex: .te<.>
-  gramm: 3sg
+  paradigm: NMLZ-case-poss
+ -flex: .te
+  gramm: 3sg,sg,nom
   gloss: POSS.3SG
+ -flex: .te<.>
+  gramm: 3sg,nonst
+  gloss: POSS.3SG
+  regex-next: ^[.<>0-9,]*[a-zāēīōūəɕɣŋ].*
+  paradigm: NMLZ-case-poss
  -flex: .tē<.>
   gramm: 3sg
   gloss: POSS.3SG
   regex-next: ^[.<>0-9,]*[a-zāēīōūəɕɣŋ].*
+  paradigm: NMLZ-case-poss
  -flex: .tēn<.>
   gramm: 3du
   gloss: POSS.3DU
   regex-prev: .*[aeiouāēīōūə][.<>]*$
+  paradigm: NMLZ-case-poss
  -flex: .en<.>//.ēn<.>
   gramm: 3du
   gloss: POSS.3DU
   regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
+  paradigm: NMLZ-case-poss
  -flex: .nəl//.janəl
   gramm: 3pl
   gloss: POSS.3PL
   regex-prev: .*[aeiouāēīōūə][.<>]*$
+  paradigm: NMLZ-case-poss
  -flex: .anəl
   gramm: 3pl
   gloss: POSS.3PL
   regex-prev: .*[^.<>aeiouāēīōūə][.<>]*$
- paradigm: NMLZ-case-poss
+  paradigm: NMLZ-case-poss
 
 
 #  MAIN VERBAL PARADIGMS
@@ -3122,7 +3204,14 @@
   gloss: PTCP.NEG
   paradigm: NMLZ_e
  
- -flex: .ime<.>//.ima<.>
+ -flex: .ime//.ima
+  gramm: ptcp_pass,sg,nom
+  gloss: PTCP.PASS
+ -flex: .ime<.>
+  gramm: ptcp_pass,nonst
+  gloss: PTCP.PASS
+  paradigm: NMLZ_te
+ -flex: .imē<.>//.ima<.>
   gramm: ptcp_pass
   gloss: PTCP.PASS
   paradigm: NMLZ_te
@@ -3133,9 +3222,16 @@
   paradigm: N_even
 
  -flex: .n//.an//.ən
-  gramm: ptcp_npst,nom,sg
+  gramm: ptcp_npst,sg,nom
   gloss: PTCP.NPST
- -flex: .ne<.>//.nē<.>//.ane<.>//.anē<.>//.əne<.>//.ənē<.>
+ -flex: .ne//.ane//.əne
+  gramm: ptcp_npst,sg,nom
+  gloss: PTCP.NPST
+ -flex: .ne<.>//.ane<.>//.əne<.>
+  gramm: ptcp_npst,nonst
+  gloss: PTCP.NPST
+  paradigm: NMLZ_te
+ -flex: .nē<.>//.anē<.>//.ənē<.>
   gramm: ptcp_npst
   gloss: PTCP.NPST
   paradigm: NMLZ_te
@@ -3188,7 +3284,14 @@
   gloss: PTCP.NEG
   paradigm: NMLZ_e
 
- -flex: .ime<.>//.ima<.>
+ -flex: .ime//.ima
+  gramm: ptcp_pass,sg,nom
+  gloss: PTCP.PASS
+ -flex: .ime<.>
+  gramm: ptcp_pass,nonst
+  gloss: PTCP.PASS
+  paradigm: NMLZ_te
+ -flex: .imē<.>//.ima<.>
   gramm: ptcp_pass
   gloss: PTCP.PASS
   paradigm: NMLZ_te
@@ -3199,9 +3302,16 @@
   paradigm: N_odd
 
  -flex: .n//.an//.ən
-  gramm: ptcp_npst,nom,sg
+  gramm: ptcp_npst,sg,nom
   gloss: PTCP.NPST
- -flex: .ne<.>//.nē<.>//.ane<.>//.anē<.>//.əne<.>//.ənē<.>
+ -flex: .ne//.ane//.əne
+  gramm: ptcp_npst,sg,nom
+  gloss: PTCP.NPST
+ -flex: .ne<.>//.ane<.>//.əne<.>
+  gramm: ptcp_npst,nonst
+  gloss: PTCP.NPST
+  paradigm: NMLZ_te
+ -flex: .nē<.>//.anē<.>//.ənē<.>
   gramm: ptcp_npst
   gloss: PTCP.NPST
   paradigm: NMLZ_te

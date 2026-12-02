@@ -367,10 +367,16 @@ class MansiAnalyzer(Analyzer):
                 if any(rxHyphens.sub('', ana.wfGlossed) == rxHyphens.sub('', word) for ana in sortedGoodAnas[i]):
                     sortedGoodAnas[i] = [ana for ana in sortedGoodAnas[i]
                                          if rxHyphens.sub('', ana.wfGlossed) == rxHyphens.sub('', word)]
+                if any('nonst' not in ana.gramm for ana in sortedGoodAnas[i]):
+                    return [ana for ana in sortedGoodAnas[i]
+                            if 'nonst' not in ana.gramm]
                 return sortedGoodAnas[i]
         if any(rxHyphens.sub('', ana.wfGlossed) == rxHyphens.sub('', word) for ana in anas):
             anas = [ana for ana in anas
                     if rxHyphens.sub('', ana.wfGlossed) == rxHyphens.sub('', word)]
+            if anas and any('nonst' not in ana.gramm for ana in anas):
+                return [ana for ana in anas
+                        if 'nonst' not in ana.gramm]
         if not defaultIfNotFound:
             anas = []
         return anas
